@@ -33,7 +33,7 @@ class Estudiante:
         else:
             return f"{self.nombre} ya está inscrito en {materia}"
     
-    def agregar_nota(self, materia: int, nota: float) ->str:
+    def agregar_nota(self, materia: str, nota: float) ->str:
         if materia in self.materias_inscritas and 0.0 <= nota <= 5.0:
             if self.promedio == 0.0:
                 self.promedio = nota
